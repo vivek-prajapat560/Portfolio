@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock Paper Scissors</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+  rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Rock Paper Scissors</h1>
+    <button onclick="playGame('Rock')">Rock</button>
+    <button onclick="playGame('Paper')">Paper</button>
+    <button onclick="playGame('Scissors')">Scissors</button>
+    <h2 id="result"></h2>
+  </div>
+  <div class="score-board">
+    <div>
+        <h3>You</h3>
+        <p id="userScore">0</p>
+    </div>
+
+    <div>
+        <h3>Draw</h3>
+        <p id="drawScore">0</p>
+    </div>
+
+    <div>
+        <h3>Computer</h3>
+        <p id="computerScore">0</p>
+    </div>
+</div>
+<button onclick="resetGame()">Reset Score</button>
+  <script src="first.js"></script>
+</body>
+</html>

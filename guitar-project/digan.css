@@ -1,0 +1,25 @@
+h1{
+  font-size: large;
+  color:deeppink
+}
+#calculater{
+  background-color:rgb(255, 192, 216);
+  border: 1px solid black;
+  border-radius: 5px;
+  width: 250px;
+}
+#display{
+  margin: 10px;
+  width: 85%;
+}
+.button-container{
+  display:flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.button{
+  color: blue;
+  width: 45px;
+  height: 40px;
+  margin: 3px;
+}
